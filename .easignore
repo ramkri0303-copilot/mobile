@@ -1,0 +1,6 @@
+.codex-run
+.expo
+.idea
+android/.gradle
+android/build
+node_modules/.cache
